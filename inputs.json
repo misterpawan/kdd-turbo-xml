@@ -1,0 +1,16 @@
+{
+  "repo": "misterpawan/turbo-xml-kdd27",
+  "revision": "3eac380ce3627d356e0e7f10bd086cf31db89d3d",
+  "sha256": {
+    "lf_amazon131k/calibration.npz": "e84b1da857f692bf9b7e4b237f5bee2d41cce5c6a94d891d45cb5d2bb043bde6",
+    "lf_amazon131k/labels.npy": "64793b78d7c4dc13a8768a842b92e490940ae0e456d5e8573b205ed16d1a8200",
+    "lf_amazon131k/workload.npz": "eccb48c1ac22d0694a611123f802f120c90250bbca60a2cb19c12accf6563dfd",
+    "lf_amazon13m/calibration.npz": "16039128dbb228046f30aceed511fc262bfd4b5d5da6c65f7440c7bb5d7cfabd",
+    "lf_amazon13m/labels.npy": "ff4e194a6d92c39d890d9bfe5029851607f6db99ee6a0026fa553410219c5cb1",
+    "lf_amazon13m/systems.npz": "500aa6559d7bf032f869b97af89805bf4252b2d3680b418f2fdfb23ee80fd3db",
+    "lf_amazon13m/workload.npz": "03a5235d483e226c11a5bd4d59f7e54805221b963385531bf7654caea11d14b5",
+    "lf_wikiseealso320k/calibration.npz": "581a8fe118f7624d735410806a19ecade7d8d5e04713f134d905b625f311981d",
+    "lf_wikiseealso320k/labels.npy": "b2e2b771960922d18691e1a8c5227677e1a1f6388b9d0c7e82bb6ec0b03594e6",
+    "lf_wikiseealso320k/workload.npz": "1e614d331e8082a02a666fa4d52f001fd0056d22ce8da6571f1a94f500587ca7"
+  }
+}

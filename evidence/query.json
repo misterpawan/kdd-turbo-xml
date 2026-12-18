@@ -1,0 +1,107 @@
+{
+  "new_experiment": true,
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "numpy": "2.5.3"
+  },
+  "runner_sha256": "b20d5aa5d8622b486b6814b34c18e980a5b3e9d0b12c58edfadf03898f309e78",
+  "production_writer_source_sha256": "8e0bcfd17e4b79a9661683341619019923c4ab4e64eacc2b22dbe05a498e5939",
+  "order_source_sha256": "b54d6a6b5f25b1a78c04c30d0fc23b7adab70e7e12a02114a6e65d07fecf0155",
+  "status": "completed",
+  "dataset": "lf_amazon13m",
+  "catalog_labels": 1305265,
+  "page_policy": "fixed65536, four routes, original head-to-tail bank0 state",
+  "repetitions": 3,
+  "warmups_per_case": 1,
+  "rows": [
+    {
+      "case": "systems512_numpy",
+      "queries": 512,
+      "request_batch": 512,
+      "query_input": "same prestaged FP32 CUDA embeddings",
+      "exclusion_format": "NumPy int64",
+      "filter_width": 247,
+      "samples_wall_ms": [
+        308.3576529752463,
+        307.9718470107764,
+        310.72444189339876
+      ],
+      "samples_backend_wall_ms": [
+        308.0049050040543,
+        307.64316907152534,
+        310.4020832106471
+      ],
+      "median_wall_ms": 308.3576529752463,
+      "median_QPS": 1660.4095765416312
+    },
+    {
+      "case": "systems512_cuda",
+      "queries": 512,
+      "request_batch": 512,
+      "query_input": "same prestaged FP32 CUDA embeddings",
+      "exclusion_format": "CUDA int64",
+      "filter_width": 247,
+      "samples_wall_ms": [
+        3451.274914899841,
+        3456.796830985695,
+        3512.243865057826
+      ],
+      "samples_backend_wall_ms": [
+        3450.9611160028726,
+        3456.4683721400797,
+        3511.8779269978404
+      ],
+      "median_wall_ms": 3456.796830985695,
+      "median_QPS": 148.1139983150253
+    },
+    {
+      "case": "same10000_numpy_requests512",
+      "queries": 10000,
+      "request_batch": 512,
+      "query_input": "same prestaged FP32 CUDA embeddings",
+      "exclusion_format": "NumPy int64",
+      "filter_width": 1187,
+      "samples_wall_ms": [
+        7179.1717149317265,
+        7154.644099995494,
+        7256.526900921017
+      ],
+      "samples_backend_wall_ms": [
+        7173.284554854035,
+        7148.617108818144,
+        7250.4930307623
+      ],
+      "median_wall_ms": 7179.1717149317265,
+      "median_QPS": 1392.918347279718
+    },
+    {
+      "case": "same10000_numpy_request10000",
+      "queries": 10000,
+      "request_batch": 10000,
+      "query_input": "same prestaged FP32 CUDA embeddings",
+      "exclusion_format": "NumPy int64",
+      "filter_width": 1187,
+      "samples_wall_ms": [
+        4995.817600050941,
+        4890.466473996639,
+        4985.054541844875
+      ],
+      "samples_backend_wall_ms": [
+        4995.499141979963,
+        4890.131057007238,
+        4984.742302913219
+      ],
+      "median_wall_ms": 4985.054541844875,
+      "median_QPS": 2005.9961061728302
+    }
+  ],
+  "same_prediction_ids_in_each_pair": true,
+  "systems_query_ids_sha256": "7a336b69a1029e8cf7d95687bab2d852adf51548df979a95924df5af9f738578",
+  "filter_file_sha256": "67c0f68122e43e2bdc0f5c15db6a0e1d552408b13c6d6b188d87015913a251bd",
+  "filter_path_QPS_ratio_numpy_over_cuda": 11.210348754545723,
+  "batch_QPS_ratio_10000_over_512": 1.4401390505699163,
+  "boundary": "prestaged GPU query input through CPU candidate IDs; excludes encoder, cold refinement and serialization; NumPy filter plan is inside timer",
+  "scope": "paired controls isolate filter format and request batching on new hardware; they do not apportion the original cross-cohort aggregate ratio"
+}

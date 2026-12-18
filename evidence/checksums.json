@@ -1,0 +1,16 @@
+{
+  "bulk.json": "f1041fbeebd7ff956f0e60d6a89c0800fcad3273b0cacf70c717f7fc8ea206dc",
+  "controls.json": "30ddad6f4fa8ec96be9e1d5ac584d79eff03391d42bbbaee4fe722d437927829",
+  "lf_amazon131k/predictions.npz": "05235022ad3a9c44d677ce8dd05f6742ba5938bd435a47393abf3494f3f53e66",
+  "lf_amazon131k/source.json": "7a74e70b8bbf66658afe29b7ed6aac342ec30fd468a96dd636dcf394906df799",
+  "lf_amazon131k/targets.npz": "024114982576e5423be067417df9e1964aacfb6bdfcf80c39e4a9160e7c0dffe",
+  "lf_amazon13m/predictions.npz": "81a731124c9ee29c0596df34fb793e63b6b936acab95643a71ecb62e54824832",
+  "lf_amazon13m/source.json": "c99e7cf294246fcc9cff225ac9b4f72f67c69419806de89d949bf3716c85e8f5",
+  "lf_amazon13m/targets.npz": "8174d949628a7760be1177f480a2559991b21a4a24d84af81a40e3d90de91040",
+  "lf_wikiseealso320k/predictions.npz": "3a9273d49c7de1eae5b84776329826a20a364b837598b1b36f44c9d73a03a9f9",
+  "lf_wikiseealso320k/source.json": "5a9292b2974cfbb51b127a0c1b7087d93944f8ed999af4361238d29a8f9b5d28",
+  "lf_wikiseealso320k/targets.npz": "9604d88a7591290842ec38181a065d774edb35dca7d2afab5daac7a35b1c1fad",
+  "query.json": "540fedf6e320d07d0de5b06d449c2631d3bfab078ce2606240afd7dcd4f3f06c",
+  "systems.json": "f8d8266adc77761a308daf6fe72db34f65e0c52358ff34aa084aac2b456cc7fb",
+  "timings.json": "862281cd52f34adabeadebe1682723793c354e4645284e9dd127d117607df686"
+}

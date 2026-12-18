@@ -1,0 +1,164 @@
+{
+  "new_experiment": true,
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "numpy": "2.5.3"
+  },
+  "runner_sha256": "b20d5aa5d8622b486b6814b34c18e980a5b3e9d0b12c58edfadf03898f309e78",
+  "production_writer_source_sha256": "8e0bcfd17e4b79a9661683341619019923c4ab4e64eacc2b22dbe05a498e5939",
+  "order_source_sha256": "b54d6a6b5f25b1a78c04c30d0fc23b7adab70e7e12a02114a6e65d07fecf0155",
+  "status": "completed",
+  "dataset": "lf_amazon13m",
+  "old_labels": 978949,
+  "new_labels": 326316,
+  "fixed_page_capacity": 65536,
+  "repetitions": 3,
+  "warmups_per_condition": 1,
+  "rows": [
+    {
+      "routes": 1,
+      "profiled": false,
+      "samples": [
+        {
+          "storage_publication_wall_ms": 179.3404968921095,
+          "id_transfer_and_CPU_mapping_wall_ms": null,
+          "page_write_visits": 6
+        },
+        {
+          "storage_publication_wall_ms": 181.65525700896978,
+          "id_transfer_and_CPU_mapping_wall_ms": null,
+          "page_write_visits": 6
+        },
+        {
+          "storage_publication_wall_ms": 183.5258868522942,
+          "id_transfer_and_CPU_mapping_wall_ms": null,
+          "page_write_visits": 6
+        }
+      ],
+      "median_storage_publication_wall_ms": 181.65525700896978,
+      "median_id_transfer_and_CPU_mapping_wall_ms": null
+    },
+    {
+      "routes": 1,
+      "profiled": true,
+      "samples": [
+        {
+          "storage_publication_wall_ms": 201.93104492500424,
+          "id_transfer_and_CPU_mapping_wall_ms": 197.40357086993754,
+          "page_write_visits": 6
+        },
+        {
+          "storage_publication_wall_ms": 179.8607250675559,
+          "id_transfer_and_CPU_mapping_wall_ms": 176.3095143251121,
+          "page_write_visits": 6
+        },
+        {
+          "storage_publication_wall_ms": 179.59563806653023,
+          "id_transfer_and_CPU_mapping_wall_ms": 176.03615927509964,
+          "page_write_visits": 6
+        }
+      ],
+      "median_storage_publication_wall_ms": 179.8607250675559,
+      "median_id_transfer_and_CPU_mapping_wall_ms": 176.3095143251121
+    },
+    {
+      "routes": 2,
+      "profiled": false,
+      "samples": [
+        {
+          "storage_publication_wall_ms": 178.84756694547832,
+          "id_transfer_and_CPU_mapping_wall_ms": null,
+          "page_write_visits": 7
+        },
+        {
+          "storage_publication_wall_ms": 175.28763809241354,
+          "id_transfer_and_CPU_mapping_wall_ms": null,
+          "page_write_visits": 7
+        },
+        {
+          "storage_publication_wall_ms": 179.7896451316774,
+          "id_transfer_and_CPU_mapping_wall_ms": null,
+          "page_write_visits": 7
+        }
+      ],
+      "median_storage_publication_wall_ms": 178.84756694547832,
+      "median_id_transfer_and_CPU_mapping_wall_ms": null
+    },
+    {
+      "routes": 2,
+      "profiled": true,
+      "samples": [
+        {
+          "storage_publication_wall_ms": 182.2385450359434,
+          "id_transfer_and_CPU_mapping_wall_ms": 178.25759784318507,
+          "page_write_visits": 7
+        },
+        {
+          "storage_publication_wall_ms": 175.34752492792904,
+          "id_transfer_and_CPU_mapping_wall_ms": 171.2272884324193,
+          "page_write_visits": 7
+        },
+        {
+          "storage_publication_wall_ms": 185.88357791304588,
+          "id_transfer_and_CPU_mapping_wall_ms": 181.62108259275556,
+          "page_write_visits": 7
+        }
+      ],
+      "median_storage_publication_wall_ms": 182.2385450359434,
+      "median_id_transfer_and_CPU_mapping_wall_ms": 178.25759784318507
+    },
+    {
+      "routes": 4,
+      "profiled": false,
+      "samples": [
+        {
+          "storage_publication_wall_ms": 178.2633049879223,
+          "id_transfer_and_CPU_mapping_wall_ms": null,
+          "page_write_visits": 9
+        },
+        {
+          "storage_publication_wall_ms": 177.19461396336555,
+          "id_transfer_and_CPU_mapping_wall_ms": null,
+          "page_write_visits": 9
+        },
+        {
+          "storage_publication_wall_ms": 180.8969839476049,
+          "id_transfer_and_CPU_mapping_wall_ms": null,
+          "page_write_visits": 9
+        }
+      ],
+      "median_storage_publication_wall_ms": 178.2633049879223,
+      "median_id_transfer_and_CPU_mapping_wall_ms": null
+    },
+    {
+      "routes": 4,
+      "profiled": true,
+      "samples": [
+        {
+          "storage_publication_wall_ms": 200.36369119770825,
+          "id_transfer_and_CPU_mapping_wall_ms": 194.0762761514634,
+          "page_write_visits": 9
+        },
+        {
+          "storage_publication_wall_ms": 185.13672705739737,
+          "id_transfer_and_CPU_mapping_wall_ms": 179.4032279867679,
+          "page_write_visits": 9
+        },
+        {
+          "storage_publication_wall_ms": 182.0500858593732,
+          "id_transfer_and_CPU_mapping_wall_ms": 176.68535676784813,
+          "page_write_visits": 9
+        }
+      ],
+      "median_storage_publication_wall_ms": 185.13672705739737,
+      "median_id_transfer_and_CPU_mapping_wall_ms": 179.4032279867679
+    }
+  ],
+  "profiled_writer_source_sha256": "ff9b9cf5ee5dfb1a5668544685b280a5906b8c82265bf56c31fa7ac27a9c8302",
+  "scope": "same actual fields and old/new counts; 1/2/4 storage partitions; 4-route unchanged representation; other route tags collapsed only for storage sensitivity",
+  "profile_boundary": "per-page ID device-to-host transfer, Python list conversion and location-dictionary loop; includes any wait for preceding GPU writes",
+  "measurement_boundary": "original operational storage-publication timer; encoding/staging/validation/old-prefix auditing and global-ID-set update excluded",
+  "four_route_old_prefix_pointer_hash_and_suffix_ledger_checked": true
+}

@@ -1,0 +1,55 @@
+{
+  "label_count": 131073,
+  "original_result_sha256": "df82606ea8755b16b2c5b8113ed85cee2056f8367467e2561fd3cf0e9b5701a7",
+  "source_sha256": {
+    "confirm_test_ids": "f0363b492d7461dcf6a9a04c5ec4ce5bcbd9f066b76cd0b3676d47e090f6fdba",
+    "filter_pairs": "512c1f65b5bfe133fe784a69e964de26f7f8e6b9f5122884d0cd4c4608ec7055",
+    "label_embeddings": "64793b78d7c4dc13a8768a842b92e490940ae0e456d5e8573b205ed16d1a8200",
+    "test_embeddings": "d852c19d1c5bf7dceb0d5558bc5e17bc916613cc1204f5a549a34b07c88ac981",
+    "y_test": "92cc8303e7bd57e9d29d7a4a137a1646df065cdf9e715715e32c6d7f223c3726"
+  },
+  "calibration_sha256": "e84b1da857f692bf9b7e4b237f5bee2d41cce5c6a94d891d45cb5d2bb043bde6",
+  "reference_sha256": "22be79735e99eddcb0d84a9221ba96097a3ffbec6559ec08905ba925a8619bd0",
+  "stored_bytes": {
+    "gpu": 45252764,
+    "cold": 202376712
+  },
+  "measurements": [
+    {
+      "candidate_width": 5,
+      "arrays_sha256": "67f8a02bf16cf1d50438b112155dce9edc860b90ffd4b8c29aac4bb144c82447",
+      "candidate_search_wall_ms": 303.2505717128515,
+      "refinement_wall_ms": 2.550889737904072,
+      "candidate_misses": 13,
+      "p1_harmful_queries": 3,
+      "final_top1_mismatches": 84
+    },
+    {
+      "candidate_width": 10,
+      "arrays_sha256": "ddc52abcdb896b1f933a27db83f29c5c957a3277650e3925d2c48fae38fa7edb",
+      "candidate_search_wall_ms": 309.19727589935064,
+      "refinement_wall_ms": 4.089601803570986,
+      "candidate_misses": 5,
+      "p1_harmful_queries": 3,
+      "final_top1_mismatches": 79
+    },
+    {
+      "candidate_width": 16,
+      "arrays_sha256": "a3a1d4eb7bc90b5116c760051701d651bccfce1494722282b4807577c12059f6",
+      "candidate_search_wall_ms": 309.8321850411594,
+      "refinement_wall_ms": 6.204823963344097,
+      "candidate_misses": 2,
+      "p1_harmful_queries": 3,
+      "final_top1_mismatches": 81
+    },
+    {
+      "candidate_width": 32,
+      "arrays_sha256": "4948b7f6d675e0272ab87b5e96ef746efec142b7c41a5b02f9e12287cd40fb6a",
+      "candidate_search_wall_ms": 310.9909938648343,
+      "refinement_wall_ms": 11.848952155560255,
+      "candidate_misses": 1,
+      "p1_harmful_queries": 3,
+      "final_top1_mismatches": 86
+    }
+  ]
+}
